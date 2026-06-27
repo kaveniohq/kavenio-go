@@ -1,0 +1,61 @@
+# MoveAccountRequest
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**ProfileId** | **NullableString** |  | 
+
+## Methods
+
+### NewMoveAccountRequest
+
+`func NewMoveAccountRequest(profileId NullableString, ) *MoveAccountRequest`
+
+NewMoveAccountRequest instantiates a new MoveAccountRequest object
+This constructor will assign default values to properties that have it defined,
+and makes sure properties required by API are set, but the set of arguments
+will change when the set of required properties is changed
+
+### NewMoveAccountRequestWithDefaults
+
+`func NewMoveAccountRequestWithDefaults() *MoveAccountRequest`
+
+NewMoveAccountRequestWithDefaults instantiates a new MoveAccountRequest object
+This constructor will only assign default values to properties that have it defined,
+but it doesn't guarantee that properties required by API are set
+
+### GetProfileId
+
+`func (o *MoveAccountRequest) GetProfileId() string`
+
+GetProfileId returns the ProfileId field if non-nil, zero value otherwise.
+
+### GetProfileIdOk
+
+`func (o *MoveAccountRequest) GetProfileIdOk() (*string, bool)`
+
+GetProfileIdOk returns a tuple with the ProfileId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetProfileId
+
+`func (o *MoveAccountRequest) SetProfileId(v string)`
+
+SetProfileId sets ProfileId field to given value.
+
+
+### SetProfileIdNil
+
+`func (o *MoveAccountRequest) SetProfileIdNil(b bool)`
+
+ SetProfileIdNil sets the value for ProfileId to be an explicit nil
+
+### UnsetProfileId
+`func (o *MoveAccountRequest) UnsetProfileId()`
+
+UnsetProfileId ensures that no value is present for ProfileId, not even an explicit nil
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
+

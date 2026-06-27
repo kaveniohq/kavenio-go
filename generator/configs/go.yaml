@@ -1,0 +1,11 @@
+generatorName: go
+inputSpec: openapi/openapi.json
+outputDir: generated/go
+gitHost: github.com
+gitUserId: kaveniohq
+gitRepoId: kavenio-go
+packageName: kavenio
+additionalProperties:
+  packageName: kavenio
+  isGoSubmodule: true
+  disallowAdditionalPropertiesIfNotPresent: false
