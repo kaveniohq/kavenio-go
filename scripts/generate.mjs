@@ -1,9 +1,11 @@
 import {
+  readdirSync,
   copyFileSync,
   existsSync,
   mkdirSync,
   readFileSync,
   rmSync,
+  statSync,
   writeFileSync,
 } from "node:fs";
 import { spawnSync } from "node:child_process";
@@ -138,5 +140,32 @@ function fixGoModulePath() {
       ),
       "utf8",
     );
+  }
+
+  replaceInFiles("generated/go", [
+    [
+      "github.com/kaveniohq/kavenio-go/kavenio",
+      "github.com/kaveniohq/kavenio-go/generated/go",
+    ],
+  ]);
+}
+
+function replaceInFiles(root, replacements) {
+  for (const entry of readdirSync(root)) {
+    const entryPath = `${root}/${entry}`;
+    const stats = statSync(entryPath);
+
+    if (stats.isDirectory()) {
+      replaceInFiles(entryPath, replacements);
+      continue;
+    }
+
+    let content = readFileSync(entryPath, "utf8");
+
+    for (const [search, replacement] of replacements) {
+      content = content.replaceAll(search, replacement);
+    }
+
+    writeFileSync(entryPath, content, "utf8");
   }
 }

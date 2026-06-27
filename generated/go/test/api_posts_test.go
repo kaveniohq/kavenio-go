@@ -14,7 +14,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"testing"
-	openapiclient "github.com/kaveniohq/kavenio-go/kavenio"
+	openapiclient "github.com/kaveniohq/kavenio-go/generated/go"
 )
 
 func Test_kavenio_PostsAPIService(t *testing.T) {

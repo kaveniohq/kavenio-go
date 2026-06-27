@@ -27,7 +27,7 @@ import (
 	"context"
 	"fmt"
 	"os"
-	openapiclient "github.com/kaveniohq/kavenio-go/kavenio"
+	openapiclient "github.com/kaveniohq/kavenio-go/generated/go"
 )
 
 func main() {
@@ -93,7 +93,7 @@ import (
 	"context"
 	"fmt"
 	"os"
-	openapiclient "github.com/kaveniohq/kavenio-go/kavenio"
+	openapiclient "github.com/kaveniohq/kavenio-go/generated/go"
 )
 
 func main() {
@@ -159,7 +159,7 @@ import (
 	"context"
 	"fmt"
 	"os"
-	openapiclient "github.com/kaveniohq/kavenio-go/kavenio"
+	openapiclient "github.com/kaveniohq/kavenio-go/generated/go"
 )
 
 func main() {
