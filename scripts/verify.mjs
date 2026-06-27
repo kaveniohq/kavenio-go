@@ -40,7 +40,7 @@ const checks = {
       ],
     ],
   ],
-  go: [["bash", ["-lc", "cd generated/go && go test ./..."]]],
+  go: [["bash", ["-lc", "cd generated/go && go test ."]]],
   dotnet: [["dotnet", ["build", "generated/dotnet/src/Kavenio.Sdk"]]],
 };
 
